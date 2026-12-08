@@ -30,7 +30,7 @@
 <p>
   <a href="https://charith-ai-design-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Charith003"><img src="https://img.shields.io/badge/GitHub-@Charith003-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/charith-mandhalapu/"><img src="https://img.shields.io/badge/LinkedIn-Add%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn placeholder — replace URL" /></a>
+  <a href="https://www.linkedin.com/in/charith-mandhalapu/"><img src="https://img.shields.io/badge/LinkedIn%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Charith003&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
