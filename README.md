@@ -191,31 +191,6 @@ A selection of public repositories that best demonstrate my interests across age
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/Charith003">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Charith003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
-</a>
-<a href="https://github.com/Charith003">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Charith003&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used languages" />
-</a>
-
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=Charith003&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA" alt="GitHub contribution streak" />
-</a>
-
-<a href="https://github.com/Charith003">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Charith003&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=22D3EE&area=true&hide_border=true" alt="GitHub contribution activity graph" width="98%" />
-</a>
-
-</div>
-
-<sub>These cards are rendered by third-party services and may be temporarily unavailable or rate-limited. They display data those services can retrieve from GitHub; they are not manually stated statistics.</sub>
-
----
-
 ## Contribution Snake
 
 <div align="center">
