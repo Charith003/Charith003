@@ -33,8 +33,6 @@
   <a href="https://www.linkedin.com/in/charith-mandhalapu/"><img src="https://img.shields.io/badge/LinkedIn%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Charith003&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
-
 </div>
 
 ---
