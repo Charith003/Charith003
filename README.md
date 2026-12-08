@@ -1,5 +1,5 @@
 
-<h2 align="center">🐍 Contribution Graph</h2>
+<h2 align="center">Contribution Graph</h2>
 
 <picture>
   <source
@@ -71,10 +71,9 @@ class Charith:
 <p align="left">
   <a href="https://charith-ai-design-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Charith003"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn placeholder" /></a>
+  <a href="www.linkedin.com/in/charith-mandhalapu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn placeholder" /></a>
 </p>
 
-> **Before publishing:** replace `YOUR-LINKEDIN-USERNAME` in both LinkedIn badge URLs with your real public LinkedIn username. No LinkedIn URL was supplied, so this is deliberately a placeholder.
 
 ---
 
